@@ -65,7 +65,8 @@ import { injectTailwindSourceIfNeeded } from './tailwind'
 
 export default function useClassy(options: ClassyOptions = {}): PluginOption {
   let ignoredDirectories: string[] = []
-  let allClassesSet: Set<string> = new Set()
+  // Never reassigned: the Blade watcher and pending debounced writes hold this reference.
+  const allClassesSet: Set<string> = new Set()
   let isBuild = false
   /** True when this plugin instance is attached to an SSR / server build. */
   let isSSR = false
@@ -495,7 +496,7 @@ export default function useClassy(options: ClassyOptions = {}): PluginOption {
         syncEnvironmentFlags(undefined, environment)
 
       if (debug) console.log('🎩 Build starting, resetting state.')
-      allClassesSet = new Set()
+      allClassesSet.clear()
       classRefCounts.clear()
       transformCache.clear()
       fileClassMap.clear()
