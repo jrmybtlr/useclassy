@@ -195,7 +195,7 @@ export function setupBladeFileWatching(
       const result = processCode(content)
       if (applyFileClasses(filePath, result.fileSpecificClasses)) {
         if (debug) console.log('🎩 Blade file classes changed, updating output file.')
-        writeDebounced(allClassesSet, outputDir, outputFileName)
+        writeDebounced(allClassesSet, outputDir, outputFileName, projectRoot)
       }
     }
     catch (error) {

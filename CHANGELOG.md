@@ -1,5 +1,8 @@
 ## Unreleased
 
+### Fixes
+- **blade:** Write new classes to the manifest when a Blade file changes in dev, and write to `manifestRoot` rather than the working directory ([#58](https://github.com/jrmybtlr/useclassy/issues/58)).
+
 ### Improvements
 - **ci:** Add Context7 refresh workflow that auto-submits on first run, then refreshes on every `main` push.
 - **docs:** Add `context7.json` and Context7 submission notes so MCP agents can index UseClassy.
