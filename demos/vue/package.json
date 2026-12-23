@@ -21,9 +21,9 @@
   },
   "devDependencies": {
     "@nuxthub/core": "^0.10.7",
-    "@tailwindcss/vite": "4.1.12",
-    "nuxt": "^4.4.8",
-    "tailwindcss": "4.1.4",
+    "@tailwindcss/vite": "4.3.3",
+    "nuxt": "^4.6.4",
+    "tailwindcss": "4.3.3",
     "tailwindcss-motion": "^1.1.1",
     "wrangler": "^4.59.1"
   },
