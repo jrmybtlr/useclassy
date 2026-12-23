@@ -10,16 +10,16 @@
     "check": "svelte-check --tsconfig ./tsconfig.app.json"
   },
   "dependencies": {
-    "tailwindcss": "4.1.4",
+    "tailwindcss": "4.3.3",
     "vite-plugin-useclassy": "workspace:*"
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^7.2.0",
-    "@tailwindcss/vite": "4.1.12",
+    "@tailwindcss/vite": "4.3.3",
     "@tsconfig/svelte": "^5.0.4",
     "svelte": "^5.46.4",
     "svelte-check": "^4.1.6",
     "typescript": "^5.8.3",
-    "vite": "^8.1.0"
+    "vite": "^8.2.5"
   }
 }
